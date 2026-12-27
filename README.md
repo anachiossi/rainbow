@@ -17,7 +17,7 @@
 </p>
 
 > 🔴🟠🟡🟢🔵🟣 Feeling blue about `\033[38;5;196m`? rainbow names all 256
-> terminal colours after real pigments: `vermilion`, `gamboge`, `ultramarine`.
+> terminal colours, from `tangerine` and `turquoise` to `lavender` and `emerald`.
 > A *hue*-ge improvement. 😉
 
 ## 📦 Install
