@@ -20,6 +20,10 @@
 > terminal colours, from `tangerine` and `turquoise` to `lavender` and `emerald`.
 > A *hue*-ge improvement. 😉
 
+<p align="center">
+  <img src="docs/wave.svg" alt="the words she comes in colors everywhere, each letter on a different colour, in a rainbow wave" width="90%">
+</p>
+
 ## 📦 Install
 
 ```bash
@@ -31,13 +35,13 @@ pip install git+https://github.com/anachiossi/rainbow
 ```python
 from rainbow import ink, paper, write, name, nearest
 
-write("careful", ink="vermilion", paper="soot")  # the text, coloured
-ink("vermilion")                # '38;5;196'  code for the text colour
-paper("blackberry")             # '48;5;53'   code for the background
+write("mint condition", ink="lampblack", paper="mint")  # the text, coloured
+ink("tangerine")                # '38;5;208'  code for the text colour
+paper("lavender")               # '48;5;140'  code for the background
 name(nearest(255, 136, 0))      # 'tangerine' closest colour to any RGB
 ```
 
-A number works wherever a name does: `ink(196)` is `ink("vermilion")`.
+A number works wherever a name does: `ink(208)` is `ink("tangerine")`.
 Spelling is forgiving (`"Dusty Rose"`, `gray`), and a typo is an error with a hint:
 
 <p align="center">
@@ -57,6 +61,12 @@ python3 -m rainbow
 Five ribbons (vivid, dusty, pale, tinted greys, greys), each running red to
 magenta. The 16 basic colours come last: your terminal theme decides how they
 look, so `nearest()` never returns them.
+
+Or see all 240 named colours at once, each tile wearing its own name:
+
+<p align="center">
+  <img src="docs/swatches.svg" alt="all 240 named colours as labelled tiles, grouped into vivid, dusty, pale, tinted greys and greys" width="100%">
+</p>
 
 ## 🧪 Tests
 
