@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rainbow"
+version = "1.0.0"
+description = "Terminal colours by name instead of by number"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["terminal", "ansi", "colour", "256"]
+dependencies = []
+authors = [{ name = "anachiossi" }]
+license = { text = "MIT" }
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Terminals",
+    "Typing :: Typed",
+    "License :: OSI Approved :: MIT License",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/anachiossi/rainbow"
