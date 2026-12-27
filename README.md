@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Terminal colours by name instead of by number.</b><br>
-  <i>Because nobody ever said "paint it 196" with a straight face.</i> 🖌️
+  <i>She comes in colors everywhere.</i> 🌈
 </p>
 
 <p align="center">
